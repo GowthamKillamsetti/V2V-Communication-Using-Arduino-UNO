@@ -38,14 +38,16 @@ This project consists of two robotic vehicles:
 
 ## Repository Structure
 
-```text
 V2V-Communication-Using-Arduino/
 │
 ├── README.md
+│
 ├── codes/
 │   ├── leader/
-│   ├── follower/
-│   └── standalone-demo/
+│   │   └── leader.ino
+│   │
+│   └── follower/
+│       └── follower.ino
 │
 ├── hardware/
 │   ├── components.md
@@ -58,13 +60,9 @@ V2V-Communication-Using-Arduino/
 └── testing/
     ├── test-results.md
     └── images/
-```
-
 ## Project Status
 
 Hardware assembly and software development are part of this project. The complete V2V communication and coordinated movement system is being developed and tested.
-
-The standalone distance-based follower demonstration is maintained separately from the Bluetooth-based implementation.
 
 ## Learning Outcomes
 
