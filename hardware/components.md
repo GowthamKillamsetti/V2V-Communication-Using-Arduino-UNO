@@ -10,9 +10,9 @@ The V2V Communication project uses two Arduino-based robotic vehicles that commu
 | HC-05 Bluetooth module | 2 | Wireless communication between vehicles |
 | HC-SR04 Ultrasonic sensor | 2 | Distance measurement and obstacle detection |
 | L298N Motor driver | 2 | Controls DC motor direction and speed |
-| DC geared motors | 4 | Vehicle movement |
+| DC geared motors | 8 | Vehicle movement |
 | Robot chassis | 2 | Mechanical structure of vehicles |
-| Wheels | 4 | Vehicle movement |
+| Wheels | 8 | Vehicle movement |
 | Battery | 2 sets | Power supply |
 | Jumper wires | As required | Electrical connections |
 
