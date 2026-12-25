@@ -9,6 +9,18 @@ This project consists of two robotic vehicles:
 - **Leader Vehicle:** Detects obstacles using an ultrasonic sensor and transmits its status wirelessly.
 - **Follower Vehicle:** Receives the leader's status and adjusts its movement based on the communication status and measured distance.
 
+## Technical Specifications
+
+| Parameter | Specification |
+|---|---|
+| Microcontroller | Arduino Uno |
+| Wireless Communication | HC-05 Bluetooth |
+| Obstacle Detection | HC-SR04 Ultrasonic Sensor |
+| Motor Driver | L298N |
+| Programming Language | Embedded C/C++ |
+| Communication Architecture | Leader–Follower V2V |
+| Motor Control | PWM-based speed control |
+
 ## Key Features
 
 - Wireless communication using HC-05 Bluetooth modules.
