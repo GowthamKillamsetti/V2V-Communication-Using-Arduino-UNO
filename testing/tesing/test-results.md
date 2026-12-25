@@ -1,27 +1,31 @@
 # Testing and Results
 
-## 1. Testing Objectives
+## 1. Testing Overview
 
-To verify the individual hardware modules, Bluetooth communication and coordinated movement of the leader and follower vehicles.
+The V2V robotic vehicle prototype was developed and tested through multiple practical sessions. The testing covered individual hardware modules, Bluetooth communication, obstacle detection and coordinated vehicle movement.
 
-## 2. Planned Test Cases
+## 2. Completed Tests
 
 | Test | Description | Status |
 |---|---|---|
-| Motor test | Verify forward, reverse and stopping operations | Pending |
-| Ultrasonic test | Verify distance measurement | Pending |
-| Bluetooth test | Verify communication between HC-05 modules | Tested separately |
-| Obstacle detection | Verify leader response to obstacles | Pending |
-| Follower speed control | Verify speed adjustment based on distance | Pending |
-| Complete V2V test | Verify integrated leader-follower operation | Pending |
+| Motor test | Verified forward, reverse and stopping operations on both vehicles | Completed |
+| Ultrasonic test | Verified distance measurement using HC-SR04 | Completed |
+| Obstacle detection | Verified obstacle detection by the leader vehicle | Completed |
+| Obstacle avoidance | Verified the leader vehicle's obstacle-avoidance movement | Completed |
+| Bluetooth test | Verified wireless communication using HC-05 modules | Completed |
+| V2V response | Verified leader-to-follower communication and follower speed reduction | Completed |
 
 ## 3. Observations
 
-Test observations, measured values and photographs will be added after testing.
+- Both robotic vehicles were assembled and their motor operations were tested.
+- The leader vehicle successfully detected obstacles using ultrasonic sensing.
+- HC-05 modules successfully exchanged wireless messages.
+- The follower vehicle responded to leader communication by reducing its speed.
+- Subsequent code modifications introduced communication and integration issues that require further debugging.
 
 ## 4. Future Improvements
 
-- Improve Bluetooth connection reliability.
-- Implement robust distance-based coordination.
-- Improve motor control and power management.
-- Perform repeated integrated system tests.
+- Improve Bluetooth connection reliability during startup.
+- Refine distance-based speed control.
+- Improve power management and motor performance.
+- Repeat integrated testing after software modifications.
