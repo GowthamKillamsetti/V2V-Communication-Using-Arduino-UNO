@@ -76,3 +76,13 @@ Hardware assembly and software development are part of this project. The complet
 ## Disclaimer
 
 This is an academic prototype developed for educational and experimental purposes. It is not intended for use in real vehicles or public-road safety applications.
+## Project Gallery
+
+### Leader Vehicle
+![Leader Vehicle](documentation/images/leader-vehicle.jpg)
+
+### Follower Vehicle
+![Follower Vehicle](documentation/images/follower-vehicle.jpg)
+
+### Both Vehicles
+![Both Vehicles](documentation/images/both-vehicles.jpg)
