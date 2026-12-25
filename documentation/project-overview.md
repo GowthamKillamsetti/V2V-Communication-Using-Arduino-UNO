@@ -42,3 +42,21 @@ A two-vehicle robotic prototype demonstrating wireless status communication and 
 ### 6. Project Scope
 
 This is an educational prototype demonstrating basic V2V communication principles. It is not a production-ready automotive safety system.
+
+### 7. System Architecture
+flowchart TD
+    subgraph Leader["Leader Vehicle"]
+        A["HC-SR04 Ultrasonic Sensor"] --> B["Arduino Uno"]
+        B --> C["Obstacle Detection and Avoidance"]
+        B --> D["HC-05 Bluetooth"]
+    end
+
+    D <-->|"V2V Status Messages"| E["HC-05 Bluetooth"]
+
+    subgraph Follower["Follower Vehicle"]
+        E --> F["Arduino Uno"]
+        G["HC-SR04 Ultrasonic Sensor"] --> F
+        F --> H["Distance and Status Processing"]
+        H --> I["L298N Motor Driver"]
+        I --> J["DC Motors"]
+    end
