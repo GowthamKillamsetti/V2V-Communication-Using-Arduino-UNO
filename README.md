@@ -79,10 +79,10 @@ This is an academic prototype developed for educational and experimental purpose
 ## Project Gallery
 
 ### Leader Vehicle
-![Leader Vehicle](documentation/images/leader-vehicle.jpg)
+![Leader Vehicle](documentation/images/leader-vehicle.png)
 
 ### Follower Vehicle
-![Follower Vehicle](documentation/images/follower-vehicle.jpg)
+![Follower Vehicle](documentation/images/follower-vehicle.png)
 
 ### Both Vehicles
 ![Both Vehicles](documentation/images/both-vehicles.jpg)
