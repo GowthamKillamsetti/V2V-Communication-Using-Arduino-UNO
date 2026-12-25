@@ -4,6 +4,10 @@
 
 The V2V robotic vehicle prototype was developed and tested through multiple practical sessions. The testing covered individual hardware modules, Bluetooth communication, obstacle detection and coordinated vehicle movement.
 
+### Testing Duration
+
+The prototype was tested over five days during the Dussehra break, with approximately three hours of practical work per day. Testing involved hardware verification, sensor calibration, Bluetooth communication and integrated vehicle operation.
+
 ## 2. Completed Tests
 
 | Test | Description | Status |
